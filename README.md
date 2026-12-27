@@ -1,6 +1,6 @@
 # BitcoinX
 
-![bitcoinx preview](bitcoin.jpg)
+![bitcoinx preview](bitcoinx.jpg)
 
 <p align="center">
   <strong>Bitcoin & Crypto Learning Platform (Realistic Edition) Version 5.5</strong><br>
