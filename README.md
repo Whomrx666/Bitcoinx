@@ -1,17 +1,17 @@
 # BitcoinX
 
-![bitcoinx preview](https://user-images.githubusercontent.com/Whomrx666/bitcoinx-preview.png)
+![bitcoinx preview](bitcoin.jpg)
 
 <p align="center">
   <strong>Bitcoin & Crypto Learning Platform (Realistic Edition) Version 5.5</strong><br>
-  <em>"All features are virtual and designed to simulate realistic Bitcoin earnings. No real transactions involved." – Mr.X</em>
+  <em>"All features are virtual and designed to simulate realistic Bitcoin earnings. No real transactions involved." â€“ Mr.X</em>
 </p>
 
 ---
 
 ## Introduction
 
-BitcoinX is a comprehensive **educational and virtual crypto learning platform** designed to simulate the Bitcoin ecosystem in a realistic manner. It offers a variety of **30+ modules** including mining, trading, portfolio management, wallet operations, education lessons, quizzes, and many interactive features to help users understand Bitcoin, blockchain technology, and cryptocurrency mechanics — all without risking real funds.
+BitcoinX is a comprehensive **educational and virtual crypto learning platform** designed to simulate the Bitcoin ecosystem in a realistic manner. It offers a variety of **30+ modules** including mining, trading, portfolio management, wallet operations, education lessons, quizzes, and many interactive features to help users understand Bitcoin, blockchain technology, and cryptocurrency mechanics â€” all without risking real funds.
 
 Optimized for terminal environments with optional rich text and animations, BitcoinX runs smoothly on **Termux (Android)**, Linux, Windows, and other platforms supporting Python 3, with **no root access required**.
 
@@ -19,21 +19,21 @@ Optimized for terminal environments with optional rich text and animations, Bitc
 
 ## Features
 
-- **Virtual Mining Simulator** — Realistic hashrate, shares, accepted/rejected shares, and BTC mining rewards.
-- **Trading Module** — Buy/sell BTC with virtual fiat currencies and real-time simulated market prices.
-- **Multi-Currency Support** — Choose from USD, EUR, IDR, GBP, JPY, CNY, KRW, RUB, AUD, CAD.
-- **Portfolio Management** — Track BTC value, fiat balance, trade history, and mining earnings.
-- **Wallet Module** — Generate realistic Bitcoin addresses, manage fee levels, and review transactions.
-- **Blockchain Network Info** — Simulated blockchain stats like block height, difficulty, mempool, active nodes.
-- **Interactive Education** — 10+ topics explaining Bitcoin concepts with lessons and quizzes.
-- **Virtual Airdrop, Staking, Lending & Bug Bounty** — Earn virtual BTC rewards by answering questions or simulated participation.
-- **Mini-Games and Challenges** — Bitcoin Hunt, Trivia Quiz, Lottery, Cashback rewards, Surveys, Achievements.
-- **Trading Bot & Mining Pool Simulations** — Practice automated trading strategies and pool mining effects.
-- **Lightning Network & Block Explorer** — Simulated instant payments and block data exploration.
-- **News Feed & Market Analytics** — Up-to-date Bitcoin news headlines and live market charts without flicker.
-- **Save & Load Progress** — Persistent JSON save file to load your wallet and history.
-- **Full ANSI and Rich Library Support** — Enhanced terminal output when Rich is installed, else graceful fallback.
-- **Keyboard Interrupt Safety & Exit Handlers** — Smooth session termination with friendly messages.
+- **Virtual Mining Simulator** â€” Realistic hashrate, shares, accepted/rejected shares, and BTC mining rewards.
+- **Trading Module** â€” Buy/sell BTC with virtual fiat currencies and real-time simulated market prices.
+- **Multi-Currency Support** â€” Choose from USD, EUR, IDR, GBP, JPY, CNY, KRW, RUB, AUD, CAD.
+- **Portfolio Management** â€” Track BTC value, fiat balance, trade history, and mining earnings.
+- **Wallet Module** â€” Generate realistic Bitcoin addresses, manage fee levels, and review transactions.
+- **Blockchain Network Info** â€” Simulated blockchain stats like block height, difficulty, mempool, active nodes.
+- **Interactive Education** â€” 10+ topics explaining Bitcoin concepts with lessons and quizzes.
+- **Virtual Airdrop, Staking, Lending & Bug Bounty** â€” Earn virtual BTC rewards by answering questions or simulated participation.
+- **Mini-Games and Challenges** â€” Bitcoin Hunt, Trivia Quiz, Lottery, Cashback rewards, Surveys, Achievements.
+- **Trading Bot & Mining Pool Simulations** â€” Practice automated trading strategies and pool mining effects.
+- **Lightning Network & Block Explorer** â€” Simulated instant payments and block data exploration.
+- **News Feed & Market Analytics** â€” Up-to-date Bitcoin news headlines and live market charts without flicker.
+- **Save & Load Progress** â€” Persistent JSON save file to load your wallet and history.
+- **Full ANSI and Rich Library Support** â€” Enhanced terminal output when Rich is installed, else graceful fallback.
+- **Keyboard Interrupt Safety & Exit Handlers** â€” Smooth session termination with friendly messages.
 
 ---
 
@@ -56,14 +56,14 @@ $ python3 bitcoinx.py
 
 ## Usage
 
-1. **first** – Launch the platform by running:
+1. **first** â€“ Launch the platform by running:
 ```bash
 python3 bitcoinx.py
 ```
-2. **second** – On first run, you will be prompted to set your username, select fiat currency, and input starting fiat and BTC balances. You can also generate or input a Bitcoin wallet address.
-3. **Third** – Navigate through the main menu with number inputs from `0` to `31`, selecting modules like Mining, Trading, Wallet, Education, etc.
-4. **Fourth** – Each module is interactive with explanations and prompts designed to simulate realistic Bitcoin activities and rewards.
-5. **Last** – Use the `Save Progress` option before exiting to keep your wallet data and trade history.
+2. **second** â€“ On first run, you will be prompted to set your username, select fiat currency, and input starting fiat and BTC balances. You can also generate or input a Bitcoin wallet address.
+3. **Third** â€“ Navigate through the main menu with number inputs from `0` to `31`, selecting modules like Mining, Trading, Wallet, Education, etc.
+4. **Fourth** â€“ Each module is interactive with explanations and prompts designed to simulate realistic Bitcoin activities and rewards.
+5. **Last** â€“ Use the `Save Progress` option before exiting to keep your wallet data and trade history.
 
 ---
 
